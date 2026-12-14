@@ -1,0 +1,20 @@
+{
+  "name": "sumur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pencatatan pemakaian air sumur warga",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "autostart:install": "bash scripts/install-autostart.sh",
+    "autostart:uninstall": "bash scripts/uninstall-autostart.sh",
+    "migrate:tidb": "node scripts/migrate-to-tidb.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "html2canvas": "1.4.1",
+    "mysql2": "^3.26.1",
+    "pdfkit": "^0.21.0"
+  }
+}
